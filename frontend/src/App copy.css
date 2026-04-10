@@ -1,0 +1,417 @@
+.App {
+  text-align: center;
+  max-width: 100%;
+  max-height: 100%;
+  background-color: #f9f8f4;
+  margin: auto;
+}
+
+.App-logo {
+  height: 39px;
+  width: 73.41px;
+  pointer-events: none;
+}
+
+.App-header {
+  max-height: 10vh;
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  font-size: calc(10px + 2vmin);
+  background-image: url('./images/Rectangle5986.png') 50%;
+}
+
+.App-header .header-nav {
+  display: flex;
+  align-items: center;
+  margin: auto;
+  padding: 40px 124px;
+  justify-content: space-between;
+}
+
+.App-header .nav-bar {
+  display: flex;
+  gap: 12px;
+}
+
+.App-link {
+  border-radius: 10px;
+  text-decoration: none;
+  font-family: "Syne", sans-serif;
+  font-weight: 700;
+  font-style: bold;
+  font-size: 16px;
+  text-align: center;
+  padding: 0 50px;
+  border-radius: 10px;
+  width: 70px;
+  height: 60px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #003303;
+}
+
+.login {
+  color: #24262D;
+}
+
+.signup {
+  background: linear-gradient(to right, #dd5690, #fdb95f);
+  color: white;
+}
+
+#signupForm .reset {
+  margin-top: 20px;
+  height: 46px;
+}
+
+#signupForm .submit {
+  color: white;
+  margin-top: 20px;
+  background: linear-gradient(to right, #dd5690, #fcb561);
+}
+
+.signup-container {
+  width: 100%;
+  height: 100vh;
+  background: #F9F8F4;
+  display: flex;
+  position: relative;
+}
+
+.signup-left-panel {
+  width: 55%;
+  background-image: url('./images/Group.png');
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.signup-right-panel {
+  width: 45%;
+  align-items: center;
+}
+
+#signupForm {
+  align-items: center;
+  margin: auto;
+  flex-grow: 1
+}
+
+.login-container {
+  width: 100%;
+  height: 100vh;
+  background-color: #f9f8f4;
+  display: flex;
+  position: relative;
+}
+
+.left-panel {
+  width: 55%;
+  background: linear-gradient(181.71deg, rgba(246, 232, 234, 0.24) -5%, rgba(249, 240, 230, 0.24) 37.12%, rgba(244, 158, 109, 0.24) 143.7%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loop2earn {
+  background-image: url('./images/Group.png');
+  background-repeat: no-repeat;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right-panel {
+  width: 45%;
+  align-items: center;
+}
+
+#loginForm {
+  align-items: center;
+  margin: auto;
+  flex-grow: 1
+}
+
+.title {
+  font-family: "Montserrat", sans-serif;
+  text-align: center;
+  letter-spacing: 10%;
+  color: #372A2A;
+  margin-top: 181px;
+}
+
+.content {
+  margin-top: 25px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 160%;
+  color: #654657;
+  letter-spacing: 0%;
+}
+
+.form-group {
+  margin-top: 40px;
+}
+
+input::placeholder {
+  font-family: "Cairo", ;
+  color: #24262D;
+  line-height: 140%;
+  letter-spacing: 0%;
+  font-weight: 500;
+  font-style: Medium;
+  opacity: 1;
+}
+
+.icon-container {
+  display: flex;
+  width: 33px;
+  height: 24px;
+}
+
+.icon-container span {
+  margin-right: 8px;
+}
+
+.form-control {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  width: 336px;
+  padding: 8px 20px;
+  margin: auto;
+  border-radius: 10px;
+  border: 1px solid #f8e6d9;
+  margin-top: 24px;
+}
+
+.form-control-input {
+  font-family: cairo;
+  border: none;
+  width: 80%;
+  height: 44px;
+  padding: 0;
+}
+
+input:focus {
+  border: none;
+  outline: none;
+}
+
+input::placeholder {
+  font-family: "Cairo", ;
+  color: #24262D;
+  line-height: 140%;
+  letter-spacing: 0%;
+  font-weight: 500;
+  font-style: Medium;
+  opacity: 1;
+}
+
+.btn {
+  font-family: "Syne", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0;
+  border: none;
+  width: 376px;
+  height: 60px;
+  padding: 0 10px;
+  margin: auto;
+}
+
+.submit {
+  color: white;
+  margin-top: 100px;
+  background: linear-gradient(to right, #DD5690, #FDB95F);
+  box-shadow: 0px 6px 18px 0px #F2A69C;
+}
+
+.reset {
+  background: linear-gradient(113.87deg, rgba(221, 86, 144, 0.1) 14.81%, rgba(252, 181, 97, 0.1) 88.76%);
+  color: #24262D;
+  margin-top: 20px;
+  height: 46px;
+}
+
+.footer {
+  display: flex;
+  justify-content: center;
+  margin-top: 55px;
+}
+
+.link-item {
+  width: 67px;
+  height: 66px;
+  border-radius: 38px;
+  background: linear-gradient(to right, #ef3c89, #f9b93f);
+  border: 1px linear-gradient(to right, #f26a96, #c3268e);
+  margin: 0 10px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .App {
+    background-color: #f8ede4;
+    height: 100%;
+  }
+
+  .App-header {
+    max-height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    font-size: calc(10px + 2vmin);
+    padding: 10px;
+    width: 100%;
+    z-index: 1000;
+  }
+
+  .header-nav {
+    position: relative;
+    width: 100%;
+    padding: 0;
+  }
+
+  .App-logo {
+    position: absolute;
+    top: 17px;
+    left: 24px;
+    /* width: 50px; */
+    height: 50px;
+  }
+
+  .App-link {
+    border-radius: 10px;
+    text-decoration: underline;
+    font-style: bold;
+    font-size: 16px;
+    text-align: center;
+    background: none;
+    padding: 0;
+    border-radius: 10px;
+    width: 60px;
+    height: 40px;
+    border: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+  }
+
+  .login-container:before {
+    background: url('./images/Group.png');
+    transform: rotate(30deg);
+    width: 200%;
+    height: 200%;
+  }
+
+  .login {
+    display: none;
+  }
+
+  .title {
+    margin-top: 86px;
+  }
+
+  .content {
+    margin-top: 44px;
+  }
+
+  .signup-left-panel {
+    display: none;
+  }
+
+  .left-panel {
+    display: none;
+  }
+  .signup-right-panel {
+    width: 100%;
+  }
+
+  .loop2earn {
+    display: none;
+  }
+
+  .form-control {
+    display: flex;
+    width: 100%;
+    padding: 8px 20px;
+    margin: auto;
+    border-radius: 10px;
+    border: 1px solid #f8e6d9;
+    margin-top: 30px;
+  }
+
+  #loginForm {
+    width: 85%;
+    margin-top: 128px;
+  }
+
+  #signupForm {
+    width: 85%;
+    margin-top: 48px;
+  }
+
+  .signup {
+    color: #654657;
+    width: 67px;
+    height: 22px;
+    padding: 10px;
+    gap: 10px;
+    font-weight: 700;
+    font-style: bold;
+    font-size: 16px;
+    line-height: 140%;
+    text-align: center;
+    position: absolute;
+    right: 5%;
+    top: 11px;
+    box-shadow: 0px 6px 18px 0px #F2A69C;
+  }
+
+  .right-panel {
+    width: 100%;
+  }
+
+  .footer {
+    height: 126px;
+    background: linear-gradient(to bottom, #f6e8ea, #f9f0e6, #f49e6d);
+    border-radius: 15px 15px 0 0;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    /* animation: App-logo-spin infinite 20s linear; */
+  }
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
